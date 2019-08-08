@@ -1,0 +1,2 @@
+If you need help with esiJS, contact Gingkathfox on reddit : u/GingkathFox or in-game Gingka Akiyama
+IF you want to help expanding this wiki contact xenyaume on reddit : u/xenyaume, or in-game Farlido Tekitsu
