@@ -55,7 +55,7 @@ await esiJS.contracts.public.items(contractID) // returns all items in a Item Ex
 ```
 await esiJS.corporation.npcCorps() // returns all NPC corporations
 await esiJS.corporation.info(corporationID) // returns the info of a corporation
-await esiJS.corporation.icons(corporationID) // returns links to the corporation icon
+await esiJS.corporation.icon(corporationID) // returns links to the corporation icon
 await esiJS.corporation.allianceHistory(corporationID) // returns array of alliances this corporation has been in
 ```
 
@@ -65,7 +65,7 @@ await esiJS.corporation.allianceHistory(corporationID) // returns array of allia
 ```
 await esiJS.dogma.attrs() // returns all attributes in game
 await esiJS.dogma.attrInfo(attributeID) // returns info on a attribute
-await esiJS.dogma.dynItemInfo(itemID, typeID) // returns info on a dynamic item (eg. a railgun with a mutaplasmid)
+await esiJS.dogma.dynamicItemInfo(itemID, typeID) // returns info on a dynamic item (eg. a railgun with a mutaplasmid)
 await esiJS.dogma.effects() // returns all effects in game
 await esiJS.dogma.effectInfo(effectID) // returns info on a effect
 ```
@@ -77,9 +77,9 @@ await esiJS.dogma.effectInfo(effectID) // returns info on a effect
 await esiJS.fw.stats() // returns statistics on factions in faction warfare
 await esiJS.fw.systems() // returns systems claimed by faction warfare
 await esiJS.fw.wars() // returns data on which NPC factions are at war
-await esiJS.fw.lbs.chars() // returns top pilots in faction warfare
-await esiJS.fw.lbs.corps() // returns top corps in faction warfare
-await esiJS.fw.lbs.leaderboard() // returns top 4 factions in faction warfare
+await esiJS.fw.leaderboards.chars() // returns top pilots in faction warfare
+await esiJS.fw.leaderboards.corps() // returns top corps in faction warfare
+await esiJS.fw.leaderboards.leaderboard() // returns top 4 factions in faction warfare
 ```
 
 ***
@@ -108,7 +108,7 @@ await esiJS.insurance.prices() // returns available insurance levels for all shi
 
 # Killmails :
 ```
-await esiJS.killmails.getkillMail(killmailID, killmailHash) // returns info on a killmail
+await esiJS.killmails.killmailInfo(killmailID, killmailHash) // returns info on a killmail
 ```
 
 ***
@@ -123,7 +123,7 @@ await esiJS.loyalty.offers(corporationID) // returns a list of offers from a cor
 # Market :
 ```
 await esiJS.market.history(regionID, typeID) // returns a history of prices for a item in a region
-await esiJS.market.orders(regionID, pageNumber, buyOrSellOrAll, typeID) // returns orders for a item in a region (typeID is optional)
+await esiJS.market.orders(regionID, typeID, buyOrSellOrAll, pageNum) // returns orders for a item in a region (typeID is optional)
                                                                   // buyOrSellOrAll defaults to 'all', possible values are
                                                                   // 'buy', 'sell', or 'all'
 await esiJS.market.prices() // returns average price and adjusted price of items
